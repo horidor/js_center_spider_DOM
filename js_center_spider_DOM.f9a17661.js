@@ -1,0 +1,2 @@
+"use strict";var $spiderElement=document.querySelector("img.spider"),$wallElement=document.querySelector("div.wall"),spiderBoundingRect=$spiderElement.getBoundingClientRect();$spiderElement.style.left="".concat(($wallElement.clientWidth-spiderBoundingRect.width)/2,"px"),$spiderElement.style.top="".concat(($wallElement.clientHeight-spiderBoundingRect.height)/2,"px");
+//# sourceMappingURL=js_center_spider_DOM.f9a17661.js.map
